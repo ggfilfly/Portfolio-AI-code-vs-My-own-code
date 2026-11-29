@@ -111,4 +111,4 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 | 1. `18650` & `5V` Boost Power Rail | 2. Live Desmos Plotter (`y = sin(x)`) | 3. Complete Autonomous Rig + Switch |
 | :---: | :---: | :---: |
-| <img src="assets/battery and charge module.jpg" width="270" alt="18650 Li-Ion battery soldered to 5V USB-C boost board"> | <img src="assets/calculator autonomy.jpg" width="270" alt="Split-screen Desmos-style function plotter on ESP32"> | <img src="./assets/device01-autonomous-complete.jpg" width="270" alt="Complete untethered ESP32 calculator with SPDT rocker switch"> |
+| <img src="assets/battery and charge module.jpg" width="270" alt="18650 Li-Ion battery soldered to 5V USB-C boost board"> | <img src="assets/calculator autonomy.jpg" width="270" alt="Split-screen Desmos-style function plotter on ESP32"> | <img src="assets/add power off on button.jpg" width="270" alt="Complete untethered ESP32 calculator with SPDT rocker switch"> |
