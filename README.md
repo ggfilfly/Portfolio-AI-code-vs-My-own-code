@@ -102,13 +102,13 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Technique:** Used a mini-breadboard as an alignment jig to keep header pins strictly perpendicular (90°) and prevent solder bridges.
 * **Real-World Debugging & Lesson Learned:** Accidentally touched the `RX` SMD LED epoxy lens with the soldering iron tip (causing superficial browning). Verified via USB power-up (`POW` steady, `L` blinking) that the voltage regulator and ATmega328P microcontroller are completely undamaged.
 
+| Soldering Setup | Process & RX LED Touch | Final Soldered Pins | USB Power & Blink Test |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/soldering%20in%20process.jpg" height="220" alt="Soldering Setup"> | <img src="assets/soldering%20mistake.jpg" height="220" alt="Scorched RX LED"> | <img src="assets/soldering%20finish.jpg" height="220" alt="Final Soldered Pins"> | <img src="assets/test arduino nano.jpg" height="220" alt="Power Test"> |
+
 ### 📱 Device 01: Autonomous ESP32 Graphing Calculator (`v2.2` Build Progress)
 > **Milestone:** Transitioned from USB-tethered testing to a fully autonomous `18650`-powered instrument with a physical SPDT power switch and live Desmos-style graphing (`CALC` / `GRAPH` / `SOLVER`).
 
 | 1. `18650` & `5V` Boost Power Rail | 2. Live Desmos Plotter (`y = sin(x)`) | 3. Complete Autonomous Rig + Switch |
 | :---: | :---: | :---: |
-| <img src="assets/battery and charge module.jpg" width="270" alt="18650 Li-Ion battery soldered to 5V USB-C boost board"> | <img src="./assets/device01-desmos-sin-graph.jpg" width="270" alt="Split-screen Desmos-style function plotter on ESP32"> | <img src="./assets/device01-autonomous-complete.jpg" width="270" alt="Complete untethered ESP32 calculator with SPDT rocker switch"> |
-
-| Soldering Setup | Process & RX LED Touch | Final Soldered Pins | USB Power & Blink Test |
-| :---: | :---: | :---: | :---: |
-| <img src="assets/soldering%20in%20process.jpg" height="220" alt="Soldering Setup"> | <img src="assets/soldering%20mistake.jpg" height="220" alt="Scorched RX LED"> | <img src="assets/soldering%20finish.jpg" height="220" alt="Final Soldered Pins"> | <img src="assets/test arduino nano.jpg" height="220" alt="Power Test"> |
+| <img src="assets/battery and charge module.jpg" width="270" alt="18650 Li-Ion battery soldered to 5V USB-C boost board"> | <img src="assets/calculator autonomy.jpg" width="270" alt="Split-screen Desmos-style function plotter on ESP32"> | <img src="./assets/device01-autonomous-complete.jpg" width="270" alt="Complete untethered ESP32 calculator with SPDT rocker switch"> |
