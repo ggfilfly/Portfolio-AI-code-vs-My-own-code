@@ -104,7 +104,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 | Soldering Setup | Process & RX LED Touch | Final Soldered Pins | USB Power & Blink Test |
 | :---: | :---: | :---: | :---: |
-| <img src="assets/soldering%20in%20process.jpg" height="220" alt="Soldering Setup"> | <img src="assets/soldering%20mistake.jpg" height="220" alt="Scorched RX LED"> | <img src="assets/soldering%20finish.jpg" height="220" alt="Final Soldered Pins"> | <img src="assets/test arduino nano.jpg" height="220" alt="Power Test"> |
+| <img src="assets/soldering%20in%20process.jpg" height="220" alt="Soldering Setup"> | <img src="assets/soldering%20mistake.jpg" height="220" alt="Scorched RX LED"> | <img src="assets/add power off on button.jpg" height="220" alt="Final Soldered Pins"> | <img src="assets/test arduino nano.jpg" height="220" alt="Power Test"> |
 
 ### 📱 Device 01: Autonomous ESP32 Graphing Calculator (`v2.2` Build Progress)
 > **Milestone:** Transitioned from USB-tethered testing to a fully autonomous `18650`-powered instrument with a physical SPDT power switch and live Desmos-style graphing (`CALC` / `GRAPH` / `SOLVER`).
