@@ -112,11 +112,10 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 > **Milestone:** Completed full hardware integration into a custom-machined `120x80x50 mm` handheld enclosure with flush TFT touchscreen mounting, internal `18650` battery & USB-C charging bay, side rocker switch, and stylus-driven `v3.1` firmware (`CALC` / `GRAPH` with axis intercepts / `SOLVE` / `BASE` with `HEX`).
 
-| 1. Custom Enclosure & Exploded Assembly | 2. Finished Handheld Build (`v3.1` + Stylus) | 3. Side Power Switch & USB-C Charging Port |
-| :---: | :---: | :---: |
-| <img src="./01-ESP32-Scientific-Calculator/photos/03-enclosure-assembly-prep.jpg" width="260" alt="Enclosure Assembly Prep"> | <img src="./01-ESP32-Scientific-Calculator/photos/04-finished-enclosure-front.jpg" width="260" alt="Finished Calculator Front"> | <img src="./01-ESP32-Scientific-Calculator/photos/05-finished-enclosure-side-power.jpg" width="260" alt="Side Power Switch and USB-C"> |
-
-
 | 1. `18650` & `5V` Boost Power Rail | 2. Live Desmos Plotter (`y = sin(x)`) | 3. Complete Autonomous Rig + Switch |
 | :---: | :---: | :---: |
 | <img src="assets/battery and charge module.jpg" width="270" alt="18650 Li-Ion battery soldered to 5V USB-C boost board"> | <img src="assets/calculator autonomy.jpg" width="270" alt="Split-screen Desmos-style function plotter on ESP32"> | <img src="assets/add power off on button.jpg" width="270" alt="Complete untethered ESP32 calculator with SPDT rocker switch"> |
+
+| 1. Custom Enclosure & Exploded Assembly | 2. Finished Handheld Build (`v3.1` + Stylus) | 3. Side Power Switch & USB-C Charging Port |
+| :---: | :---: | :---: |
+| <img src="./01-ESP32-Scientific-Calculator/photos/03-enclosure-assembly-prep.jpg" width="260" alt="Enclosure Assembly Prep"> | <img src="./01-ESP32-Scientific-Calculator/photos/04-finished-enclosure-front.jpg" width="260" alt="Finished Calculator Front"> | <img src="./01-ESP32-Scientific-Calculator/photos/05-finished-enclosure-side-power.jpg" width="260" alt="Side Power Switch and USB-C"> |
