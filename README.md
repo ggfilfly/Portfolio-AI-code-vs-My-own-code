@@ -123,7 +123,8 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 #### 💬 Author's Engineering Note
 
-> *To be honest, it was really hard work. I had to solder a lot of times because of thin wires. They were felling off and were destroying and I were soldering again and again. The other problem was related with gluing: I was changing the components, was aligning them.*
-
+> *To be honest, it was really hard work. I had to solder many times because the thin wires kept falling off and breaking, so I ended up re-soldering them over and over again. Another challenge was gluing everything into place: I had to reposition and carefully align the components inside the enclosure several times.*
+>
 > Building this calculator from loose components on a breadboard into a self-contained, battery-powered handheld tool taught me far more than textbook theory ever could. Soldering the `18650` power rail, fitting the display into a custom-cut enclosure, and expanding the firmware from a basic keypad to a 4-mode graphing and base-conversion suite gave me real confidence in hardware-software integration—and even sparked excitement among my classmates and teachers when I demonstrated the prototype at school.
+
 
