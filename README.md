@@ -119,4 +119,4 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 > 
 | 1. Custom Enclosure & Exploded Assembly | 2. Finished Handheld Build (`v3.1` + Stylus) | 3. Side Power Switch & USB-C Charging Port |
 | :---: | :---: | :---: |
-| <img src="./01-ESP32-Scientific-Calculator/photos/03-enclosure-assembly-prep.jpg" width="260" alt="Enclosure Assembly Prep"> | <img src="./01-ESP32-Scientific-Calculator/photos/04-finished-enclosure-front.jpg" width="260" alt="Finished Calculator Front"> | <img src="./01-ESP32-Scientific-Calculator/photos/05-finished-enclosure-side-power.jpg" width="260" alt="Side Power Switch and USB-C"> |
+| <img src="assets/process of assembling.jpg" width="260" alt="Enclosure Assembly Prep"> | <img src="./01-ESP32-Scientific-Calculator/photos/04-finished-enclosure-front.jpg" width="260" alt="Finished Calculator Front"> | <img src="./01-ESP32-Scientific-Calculator/photos/05-finished-enclosure-side-power.jpg" width="260" alt="Side Power Switch and USB-C"> |
