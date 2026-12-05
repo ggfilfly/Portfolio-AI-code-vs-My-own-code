@@ -1,12 +1,6 @@
 /*
- * Device 02: Ultrasonic Radar & Room Area/Perimeter Meter (v2.1)
+ * Device 02: Ultrasonic Radar & Room Area/Perimeter Meter (v2.2 - Extended Range up to 5.0m)
  * Hardware: Arduino Nano, HC-SR04, SG90 Servo, 0.96" OLED (U8g2), KY-036 Touch Sensor
- * Workflow (controlled via KY-036 touch sensor on D2):
- *   - State 0: Live Ultrasonic Radar (15-165 deg sweep).
- *   - Touch 1 -> State 1: Live aim & capture Length (a).
- *   - Touch 2 -> State 2: Live aim & capture Width (b).
- *   - Touch 3 -> State 3: Compute & display Area S = a*b and Perimeter P = 2*(a+b).
- *   - Touch 4 -> Return to Live Radar.
  */
 
 #include <Arduino.h>
@@ -22,9 +16,9 @@ Servo radarServo;
 #define ECHO_PIN   10
 #define SERVO_PIN  6
 #define TOUCH_DO   2   // KY-036 digital output
-#define TOUCH_VCC  4   // Temporary +5V power pin for low-current KY-036 sensor
+#define TOUCH_VCC  4   // +5V power pin for low-current KY-036 sensor
 
-#define MAX_DIST   300 // Maximum range in cm (3.0 meters)
+#define MAX_DIST   500 // Extended maximum range in cm (5.0 meters)
 
 int distances[181];
 int currentAngle = 15;
@@ -36,7 +30,7 @@ float dimA = 0.0;
 float dimB = 0.0;
 unsigned long lastTouchTime = 0;
 
-// Single ultrasonic distance measurement in cm
+// Single ultrasonic distance measurement in cm (up to 500 cm)
 float readSingleDist() {
   digitalWrite(TRIG_PIN, LOW);
   delayMicroseconds(2);
@@ -44,27 +38,41 @@ float readSingleDist() {
   delayMicroseconds(10);
   digitalWrite(TRIG_PIN, LOW);
 
-  long duration = pulseIn(ECHO_PIN, HIGH, 35000);
+  // 38000 us timeout covers ~6.5m round-trip without stalling the servo
+  long duration = pulseIn(ECHO_PIN, HIGH, 38000);
+  if (duration == 0) return -1.0;
+
   float dist = duration * 0.0343 / 2.0;
   if (dist <= 2.0 || dist > MAX_DIST) return -1.0;
   return dist;
 }
 
-// Median-of-3 filter for stable wall readings
+// 5-sample valid median filter for long-range wall accuracy (3-5m)
 float getStableDistance() {
-  float a = readSingleDist();
-  delay(15);
-  float b = readSingleDist();
-  delay(15);
-  float c = readSingleDist();
+  float valid[5];
+  int count = 0;
 
-  if (a > b) { float t = a; a = b; b = t; }
-  if (b > c) { float t = b; b = c; b = t; }
-  if (a > b) { float t = a; a = b; b = t; }
+  for (int i = 0; i < 5; i++) {
+    float d = readSingleDist();
+    if (d > 0) {
+      valid[count++] = d;
+    }
+    delay(20); // Wait for previous ultrasonic echoes in large rooms to fade out
+  }
 
-  if (b > 0) return b;
-  if (c > 0) return c;
-  return a;
+  if (count == 0) return -1.0;
+
+  // Sort valid readings
+  for (int i = 0; i < count - 1; i++) {
+    for (int j = i + 1; j < count; j++) {
+      if (valid[i] > valid[j]) {
+        float tmp = valid[i];
+        valid[i] = valid[j];
+        valid[j] = tmp;
+      }
+    }
+  }
+  return valid[count / 2];
 }
 
 // Debounced touch check for KY-036
@@ -109,7 +117,7 @@ void loop() {
   if (isTouched()) {
     if (appState == 0) {
       appState = 1;
-      radarServo.write(90); // Center servo while aiming at walls
+      radarServo.write(90);
     } else if (appState == 1) {
       float d = getStableDistance();
       if (d > 0) {
@@ -128,13 +136,14 @@ void loop() {
   }
 
   // -----------------------------------------------------------------------
-  // STATE 0: LIVE ULTRASONIC RADAR
+  // STATE 0: LIVE ULTRASONIC RADAR (scaled to 5.0m)
   // -----------------------------------------------------------------------
   if (appState == 0) {
     radarServo.write(currentAngle);
-    delay(35);
+    delay(38);
 
-    int d = (int)readSingleDist();
+    float rawD = readSingleDist();
+    int d = (rawD > 0) ? (int)rawD : -1;
     for (int a = currentAngle - 1; a <= currentAngle + 1; a++) {
       if (a >= 0 && a <= 180) distances[a] = d;
     }
@@ -164,15 +173,15 @@ void loop() {
       u8g2.print(currentAngle);
       u8g2.print("deg");
 
-      u8g2.setCursor(45, 8);
+      u8g2.setCursor(43, 8);
       u8g2.print("[RADAR]");
 
-      u8g2.setCursor(92, 8);
-      if (d > 0 && d < 100) {
-        u8g2.print(d);
+      u8g2.setCursor(88, 8);
+      if (rawD > 0 && rawD < 100.0) {
+        u8g2.print((int)rawD);
         u8g2.print("cm");
-      } else if (d >= 100) {
-        u8g2.print(d / 100.0, 1);
+      } else if (rawD >= 100.0) {
+        u8g2.print(rawD / 100.0, 2);
         u8g2.print("m");
       } else {
         u8g2.print("---");
