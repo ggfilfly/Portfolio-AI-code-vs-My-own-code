@@ -128,23 +128,36 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 >
 > Building this calculator from loose components on a breadboard into a self-contained, battery-powered handheld tool taught me far more than textbook theory ever could. Soldering the `18650` power rail, fitting the display into a custom-cut enclosure, and expanding the firmware from a basic keypad to a 4-mode graphing and base-conversion suite gave me real confidence in hardware-software integration—and even sparked excitement among my classmates and teachers when I demonstrated the prototype at school.
 
-### Device 03: Probability & Statistics Logger — Code Evolution
+### Device 03: Probability & Statistics Logger — Code Evolution Log
 
 * **Hardware Stack:** Arduino Nano, KY-017 Tilt/Shake Sensor (`D2`), Tactile Pushbutton (`D3` with `INPUT_PULLUP`), 0.96" OLED Display (`SSD1306` via I2C).
-* **Core Goal:** Transition from a monolithic AI-generated baseline sketch to a custom modular C++ state machine written from scratch.
+* **Goal:** Build the firmware completely from scratch—moving from basic static loops to an interactive, hardware-driven C++ state machine.
 
-#### Development Stages & Iterations
+---
 
-* **v1.0 — Serial Simulation Prototype (Static `setup()` Loops):**
-  * Implemented basic `for` loops and array indexing (`counts[7]`) to tally raw frequencies for 100 coin flips and single-die rolls in the Serial Monitor.
-* **v1.1 — Modular Functions & Floating-Point Probability:**
-  * Refactored raw logic into reusable parameterized functions (`mode1_coin(int trials)`, `mode2_sumDice(int trials)`).
-  * Fixed C++ integer-division truncation by multiplying numerators by `100.0` (`float`) to compute exact real-time percentages.
-  * Built a 13-element array (`sums[13]`) to model the two-dice normal distribution (bell curve peaking around sum `7`).
-* **v1.2 — Hardware State Machine & Edge Detection (Current):**
-  * Replaced blocking loops with an interactive 3-mode state machine (`current_mode` cycling `1 → 2 → 3 → 1`) controlled via rising/falling edge detection on `D3`.
-  * Integrated the `KY-017` shake trigger (`D2`) for **Mode 1** to accumulate live coin-toss statistics across consecutive shakes, paired with **Mode 2** (two-dice distribution) and **Mode 3** (`500x` Law of Large Numbers simulation).
-  * Verified hardware wiring and state transitions in Wokwi simulator.
-* **v2.0 — OLED Graphics & Enclosure Integration (Planned):**
-  * Port Serial output to real-time bar histograms on the `0.96" OLED` via `U8g2` and assemble the final unit inside its protective enclosure.
+#### Day 1 (Dec 5, 2026) — Raw Frequency Counters & Static Loops
+
+* **What I built:**
+  * Wrote my first independent C++ loops in `setup()` to simulate 100 coin flips (`heads` / `tails`) and 100 single-die rolls (`1–6`) using an array (`counts[7]`) to track raw drop frequencies in the Serial Monitor.
+* **Key takeaways:**
+  * Learned how array indexing works in C++ (allocating size `7` so index `6` matches the 6th die face directly) and how to seed the PRNG with floating analog pin noise (`randomSeed(analogRead(A0))`).
+
+![Device 03 Code — Day 1](assets/device03-day1.png)
+
+---
+
+#### Day 2 (Dec 6, 2026) — Modular Functions, Gaussian Distribution & Hardware State Machine
+
+* **What I built:**
+  * **Percentage Probability & Functions:** Refactored static loops into reusable functions (`single_coinFlip()`, `mode2_sumDice(int trials)`, `mode3_500coin(int trials)`) and fixed C++ integer-division truncation using floating-point multiplication (`* 100.0`).
+  * **Two-Dice Bell Curve (Mode 2):** Implemented a 13-element array (`sums[13]`) to calculate real-time probabilities for two-dice sums (`2–12`), verifying the Gaussian peak around `7`.
+  * **Interactive Button & Shake Trigger:** Built a 3-mode state machine (`current_mode` cycling `1 → 2 → 3 → 1`) via edge detection on pin `D3` and wired the `KY-017` shake trigger (`D2`) to accumulate live coin-flip statistics in **Mode 1**.
+  * **Simulation Verification:** Tested the full circuit (pushbutton + tilt switch) and state transitions in Wokwi.
+
+![Device 03 Code — Day 2](assets/device03-day2.png)
+
+---
+
+#### Next Milestone (Planned)
+* **Day 3 — OLED Graphics (`U8g2`) & Enclosure:** Port Serial Monitor probability outputs to live bar histograms on the `0.96" OLED` display and mount the electronics into the custom enclosure.
 
