@@ -1,3 +1,4 @@
+#include <Arduino.h>
 void mode1_coin(int trials) {
     int heads = 0;
     int tails = 0;
