@@ -128,4 +128,23 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 >
 > Building this calculator from loose components on a breadboard into a self-contained, battery-powered handheld tool taught me far more than textbook theory ever could. Soldering the `18650` power rail, fitting the display into a custom-cut enclosure, and expanding the firmware from a basic keypad to a 4-mode graphing and base-conversion suite gave me real confidence in hardware-software integration—and even sparked excitement among my classmates and teachers when I demonstrated the prototype at school.
 
+### Device 03: Probability & Statistics Logger — Code Evolution
+
+* **Hardware Stack:** Arduino Nano, KY-017 Tilt/Shake Sensor (`D2`), Tactile Pushbutton (`D3` with `INPUT_PULLUP`), 0.96" OLED Display (`SSD1306` via I2C).
+* **Core Goal:** Transition from a monolithic AI-generated baseline sketch to a custom modular C++ state machine written from scratch.
+
+#### Development Stages & Iterations
+
+* **v1.0 — Serial Simulation Prototype (Static `setup()` Loops):**
+  * Implemented basic `for` loops and array indexing (`counts[7]`) to tally raw frequencies for 100 coin flips and single-die rolls in the Serial Monitor.
+* **v1.1 — Modular Functions & Floating-Point Probability:**
+  * Refactored raw logic into reusable parameterized functions (`mode1_coin(int trials)`, `mode2_sumDice(int trials)`).
+  * Fixed C++ integer-division truncation by multiplying numerators by `100.0` (`float`) to compute exact real-time percentages.
+  * Built a 13-element array (`sums[13]`) to model the two-dice normal distribution (bell curve peaking around sum `7`).
+* **v1.2 — Hardware State Machine & Edge Detection (Current):**
+  * Replaced blocking loops with an interactive 3-mode state machine (`current_mode` cycling `1 → 2 → 3 → 1`) controlled via rising/falling edge detection on `D3`.
+  * Integrated the `KY-017` shake trigger (`D2`) for **Mode 1** to accumulate live coin-toss statistics across consecutive shakes, paired with **Mode 2** (two-dice distribution) and **Mode 3** (`500x` Law of Large Numbers simulation).
+  * Verified hardware wiring and state transitions in Wokwi simulator.
+* **v2.0 — OLED Graphics & Enclosure Integration (Planned):**
+  * Port Serial output to real-time bar histograms on the `0.96" OLED` via `U8g2` and assemble the final unit inside its protective enclosure.
 
