@@ -1,6 +1,6 @@
 # Portfolio-AI-code-vs-My-own-code
 My journey from zero to building 4 autonomous Arduino &amp; ESP32 devices: comparing AI-generated baseline code with my own optimized implementations.
-Brief information about my projects https://github.com/ggfilfly/ggfilfly.github.io.git
+Brief information about my projects https://ggfilfly.github.io/
 
 WELCOME TO MY ENGINEERING PORTFOLIO!
 This repository documents how I went from having zero experience in electronics and C++ programming to designing, soldering, and coding four autonomous hardware devices using **Arduino** and **ESP32**.
