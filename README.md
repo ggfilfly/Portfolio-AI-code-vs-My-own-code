@@ -142,7 +142,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Key takeaways:**
   * Learned how array indexing works in C++ (allocating size `7` so index `6` matches the 6th die face directly) and how to seed the PRNG with floating analog pin noise (`randomSeed(analogRead(A0))`).
 
-* **Source Code:** [View `dev3_v0.1.ino` (Raw Frequency Counters & Static Loops)](03-Probability-Statistics-Logger/02-my-own-code/dev3_v0.1.ino)
+* **Source Code:** [View `dev3_v0.1.ino` (Raw Frequency Counters & Static Loops)](03-Probability-Statistics-Logger/dev3_v0.1.ino)
 
 ![Device 03 Code — Day 1](assets/part1_of_code_dev3.png)
 
