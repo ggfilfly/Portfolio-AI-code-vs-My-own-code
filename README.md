@@ -142,6 +142,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Key takeaways:**
   * Learned how array indexing works in C++ (allocating size `7` so index `6` matches the 6th die face directly) and how to seed the PRNG with floating analog pin noise (`randomSeed(analogRead(A0))`).
 
+* **Source Code:** [View `dev3_v0.1.ino` (Raw Frequency Counters & Static Loops)](03-Probability-Statistics-Logger/02-my-own-code/dev3_v0.1.ino)
 ![Device 03 Code — Day 1](assets/part1_of_code_dev3.png)
 
 ---
@@ -153,6 +154,10 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
   * **Two-Dice Bell Curve (Mode 2):** Implemented a 13-element array (`sums[13]`) to calculate real-time probabilities for two-dice sums (`2–12`), verifying the Gaussian peak around `7`.
   * **Interactive Button & Shake Trigger:** Built a 3-mode state machine (`current_mode` cycling `1 → 2 → 3 → 1`) via edge detection on pin `D3` and wired the `KY-017` shake trigger (`D2`) to accumulate live coin-flip statistics in **Mode 1**.
   * **Simulation Verification:** Tested the full circuit (pushbutton + tilt switch) and state transitions in Wokwi.
+
+* **Source Code:** [View `dev3_v0.2.ino` (Modular Functions, Gaussian Distribution & State Machine)](03-Probability-Statistics-Logger/02-my-own-code/dev3_v0.2.ino)
+
+![Device 03 Wokwi Simulation — Day 2](https://github.com)
 
 ![Device 03 Code — Day 2](assets/part2_of_code_dev3_check.jpg)
 
