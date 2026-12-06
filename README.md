@@ -142,7 +142,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Key takeaways:**
   * Learned how array indexing works in C++ (allocating size `7` so index `6` matches the 6th die face directly) and how to seed the PRNG with floating analog pin noise (`randomSeed(analogRead(A0))`).
 
-![Device 03 Code — Day 1](assets/device03-day1.png)
+![Device 03 Code — Day 1](assets/part1_of_code_dev3.png)
 
 ---
 
@@ -154,7 +154,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
   * **Interactive Button & Shake Trigger:** Built a 3-mode state machine (`current_mode` cycling `1 → 2 → 3 → 1`) via edge detection on pin `D3` and wired the `KY-017` shake trigger (`D2`) to accumulate live coin-flip statistics in **Mode 1**.
   * **Simulation Verification:** Tested the full circuit (pushbutton + tilt switch) and state transitions in Wokwi.
 
-![Device 03 Code — Day 2](assets/device03-day2.png)
+![Device 03 Code — Day 2](assets/part2_of_code_dev3_check.png)
 
 ---
 
