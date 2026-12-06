@@ -156,7 +156,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
   * **Interactive Button & Shake Trigger:** Built a 3-mode state machine (`current_mode` cycling `1 → 2 → 3 → 1`) via edge detection on pin `D3` and wired the `KY-017` shake trigger (`D2`) to accumulate live coin-flip statistics in **Mode 1**.
   * **Simulation Verification:** Tested the full circuit (pushbutton + tilt switch) and state transitions in Wokwi.
 
-* **Source Code:** [View `dev3_v0.2.ino` (Modular Functions, Gaussian Distribution & State Machine)](03-Probability-Statistics-Logger/02-my-own-code/dev3_v0.2.ino)
+* **Source Code:** [View `dev3_v0.2.ino` (Modular Functions, Gaussian Distribution & State Machine)](03-Probability-Statistics-Logger/dev3_v0.2.ino)
 
 ![Device 03 Code — Day 2](assets/part2_of_code_dev3_check.jpg)
 
