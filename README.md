@@ -143,6 +143,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
   * Learned how array indexing works in C++ (allocating size `7` so index `6` matches the 6th die face directly) and how to seed the PRNG with floating analog pin noise (`randomSeed(analogRead(A0))`).
 
 * **Source Code:** [View `dev3_v0.1.ino` (Raw Frequency Counters & Static Loops)](03-Probability-Statistics-Logger/02-my-own-code/dev3_v0.1.ino)
+
 ![Device 03 Code — Day 1](assets/part1_of_code_dev3.png)
 
 ---
@@ -156,8 +157,6 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
   * **Simulation Verification:** Tested the full circuit (pushbutton + tilt switch) and state transitions in Wokwi.
 
 * **Source Code:** [View `dev3_v0.2.ino` (Modular Functions, Gaussian Distribution & State Machine)](03-Probability-Statistics-Logger/02-my-own-code/dev3_v0.2.ino)
-
-![Device 03 Wokwi Simulation — Day 2](https://github.com)
 
 ![Device 03 Code — Day 2](assets/part2_of_code_dev3_check.jpg)
 
