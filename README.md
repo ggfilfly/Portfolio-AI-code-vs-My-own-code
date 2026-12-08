@@ -110,9 +110,9 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 > **Milestone:** Transitioned from USB-tethered testing to a fully autonomous `18650`-powered instrument with a physical SPDT power switch and live Desmos-style graphing (`CALC` / `GRAPH` / `SOLVER`).
 >
 
-| 1. `18650` & `5V` Boost Power Rail | 2. Live Desmos Plotter (`y = sin(x)`) | 3. Complete Autonomous Rig + Switch |
-| :---: | :---: | :---: |
-| <img src="assets/battery and charge module.jpg" width="270" alt="18650 Li-Ion battery soldered to 5V USB-C boost board"> | <img src="assets/calculator autonomy.jpg" width="270" alt="Split-screen Desmos-style function plotter on ESP32"> | <img src="assets/add power off on button.jpg" width="270" alt="Complete untethered ESP32 calculator with SPDT rocker switch"> |
+1. `18650` & `5V` Boost Power Rail | 2. Live Desmos Plotter (`y = sin(x)`) | 3. Complete Autonomous Rig + Switch |
+:---: | :---: | :---: |
+<img src="assets/battery and charge module.jpg" width="270" alt="18650 Li-Ion battery soldered to 5V USB-C boost board"> | <img src="assets/calculator autonomy.jpg" width="270" alt="Split-screen Desmos-style function plotter on ESP32"> | <img src="assets/add power off on button.jpg" width="270" alt="Complete untethered ESP32 calculator with SPDT rocker switch"> |
 
 > ### 📱 Device 01: Final Enclosure Integration & Finished Build (`v3.1` Release)
 
