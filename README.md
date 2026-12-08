@@ -165,3 +165,55 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 #### Next Milestone (Planned)
 * **Day 3 — OLED Graphics (`U8g2`) & Enclosure:** Port Serial Monitor probability outputs to live bar histograms on the `0.96" OLED` display and mount the electronics into the custom enclosure.
 
+### Device 04: 4WD Bluetooth Rover — Engineering & Build Log
+
+* **Hardware Stack:** Arduino Nano, L298N Dual H-Bridge Motor Driver, 4× TT DC Gear Motors, BLE Serial Module (`D10`/`D11`), Dual `18650` Li-Ion Series Pack (`7.4–8.4V`), 4WD Acrylic Dual-Deck Chassis.
+* **Core Goal:** Build a reliable, untethered 4WD robotic platform from scratch—troubleshooting power drops, mechanical gearbox failure, and wireless communication protocols along the way.
+
+---
+
+#### Stage 1 (Dec 3, 2026) — Soldering TT Gear Motors & Chassis Mounting
+* **What I built:**
+  * Soldered power leads to all four `TT` gear motors, mounted them onto the lower acrylic deck using T-brackets and screws, and fitted the four wheels onto the drive shafts.
+* **Key takeaways:**
+  * Learned how to orient mirror-imaged motor leads across left and right sides so paired wheels spin in the same forward direction when wired into the `L298N` screw terminals.
+
+![Stage 1 — Motors Soldered and Mounted on Lower Deck](assets/soldering_motors_for_car.jpg)
+
+---
+
+#### Stage 2 (Dec 3–4, 2026) — Initial L298N Wiring & AA Battery Pack Prototype
+* **What I built:**
+  * Wired the four motors into the `L298N` H-bridge (`OUT1–OUT4`), connected control pins (`D4–D7`, `ENA`/`ENB`) to the `Arduino Nano` on a mini breadboard, and ran initial drive tests using a `4× AA` (`6V`) battery holder.
+* **Technical bottleneck:**
+  * Discovered that `6V` from alkaline AA cells suffered severe voltage sag under four-motor stall current (especially after the `~2V` drop across the `L298N`), causing the Arduino to brown out and wheels to stutter.
+
+![Stage 2 — Initial L298N and AA Battery Setup](assets/powered_by_4_batteries.jpg)
+
+---
+
+#### Stage 3 (Dec 4–5, 2026) — NRF24L01+ Radio Control Attempt & Gearbox Failure
+* **What I built:**
+  * Built a dedicated wireless handheld transmitter using an `Arduino Uno`, `KY-023` analog joystick, and `NRF24L01+` 2.4GHz transceiver modules to control the rover over radio.
+* **Hardware setbacks:**
+  * Ran into noisy SPI wiring/power instability on the `NRF24L01+` modules and discovered that one of the original `TT` gearboxes had a seized internal gear, preventing smooth four-wheel drive.
+
+![Stage 3 — NRF24L01 Radio Control Testing](assets/attempt_to_connect_radio_control.jpg)
+
+---
+
+#### Stage 4 (Dec 8, 2026) — Hardware Upgrade: Replacement Gearbox, BLE Module & 2× 18650 Power
+* **What I built:**
+  * Replaced the jammed motor-gearbox with a brand-new `TT` unit, swapped the unstable radio link for a clean **BLE Serial module** (`SoftwareSerial` on `D10`/`D11`) controlled via the **Dabble** smartphone gamepad, and wired two `18650` Li-Ion cells in series (`8.4V` full charge) to deliver full torque without voltage drops.
+* **Source Code:** [View `01-ai-baseline.ino` (Dabble BLE Gamepad & L298N Drive)](04-4WD-Bluetooth-Rover/01-ai-baseline.ino)
+
+![Stage 4 — Upgrading to Dual 18650 Series Pack and New Gearbox](assets/powered_by_18650_batteries.jpg)
+
+---
+
+#### Stage 5 (Dec 8, 2026) — Final Dual-Deck Assembly & Testing
+* **What I built:**
+  * Secured the `2× 18650` battery holders and mini breadboard onto the lower chassis, mounted the upper acrylic deck on brass `M3` standoffs, and verified responsive hold-to-drive controls (`Forward`, `Backward`, `Tank Left`, `Tank Right`, `Auto-Stop`).
+
+![Stage 5 — Final Assembled Rover Side View](assets/finished_car_side.jpg)
+![Stage 5 — Final Assembled Rover Top View](assets/finished_car.jpg)
