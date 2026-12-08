@@ -106,32 +106,28 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 | :---: | :---: | :---: | :---: |
 | <img src="assets/soldering%20in%20process.jpg" height="220" alt="Soldering Setup"> | <img src="assets/soldering%20mistake.jpg" height="220" alt="Scorched RX LED"> | <img src="assets/soldering finish.jpg" height="220" alt="Final Soldered Pins"> | <img src="assets/test arduino nano.jpg" height="220" alt="Power Test"> |
 
-### 📱 Device 01: Autonomous ESP32 Graphing Calculator (`v2.2` Build Progress)
-> **Milestone:** Transitioned from USB-tethered testing to a fully autonomous `18650`-powered instrument with a physical SPDT power switch and live Desmos-style graphing (`CALC` / `GRAPH` / `SOLVER`).
+### 🏎️ Device 04: 4WD Bluetooth Rover (`v0.1` Build & Evolution)
+
+> **Milestone:** Built a dual-deck 4WD robotic platform from scratch (`Arduino Nano` + `L298N` + `BLE Serial` + `2× 18650` battery pack), overcoming power sag, radio instability, and gearbox issues.
 >
 
-| 1. `18650` & `5V` Boost Power Rail | 2. Live Desmos Plotter (`y = sin(x)`) | 3. Complete Autonomous Rig + Switch |
-| :---: | :---: | :---: |
-| <img src="assets/battery and charge module.jpg" width="270" alt="18650 Li-Ion battery soldered to 5V USB-C boost board"> | <img src="assets/calculator autonomy.jpg" width="270" alt="Split-screen Desmos-style function plotter on ESP32"> | <img src="assets/add power off on button.jpg" width="270" alt="Complete untethered ESP32 calculator with SPDT rocker switch"> |
+| 1. Soldering Motors | 2. Lower Deck & Wheels | 3. `4× AA` Prototype | 4. Radio Test |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/soldering%20motors%20for%20car.jpg" width="210" alt="Soldering leads"> | <img src="assets/1v%20of%20deck.jpg" width="210" alt="Lower acrylic deck"> | <img src="assets/powered%20by%204%20batteries.jpg" width="210" alt="4x AA holder"> | <img src="assets/attempt%20to%20connect%20radio%20control.jpg" width="210" alt="Radio testing"> |
 
-> ### 📱 Device 01: Final Enclosure Integration & Finished Build (`v3.1` Release)
+> ### 🏎️ Device 04: Final Dual-Deck Integration & BLE Upgrade (`v0.1` Release)
 
-> **Milestone:** Completed full hardware integration into a custom-machined `120x80x50 mm` handheld enclosure with flush TFT touchscreen mounting, internal `18650` battery & USB-C charging bay, side rocker switch, and stylus-driven `v3.1` firmware (`CALC` / `GRAPH` with axis intercepts / `SOLVE` / `BASE` with `HEX`).
-> 
-| 1. Custom Enclosure & Exploded Assembly | 2. Finished Handheld Build (`v3.1` + Stylus) | 3. Side Power Switch & USB-C Charging Port |
+> **Milestone:** Integrated a fresh `TT` motor unit, a `2× 18650` series power pack (`7.4–8.4V`), and a `BLE` serial module running **Dabble** firmware on brass standoffs.
+>
+
+| 1. `2× 18650` Power Upgrade | 2. Finished Build (Side) | 3. Finished Build (Top) |
 | :---: | :---: | :---: |
-| <img src="assets/process of assembling.jpg" width="260" alt="Enclosure Assembly Prep"> | <img src="assets/finished calculator.jpg" width="260" alt="Finished Calculator Front"> | <img src="assets/finished calculator side view.jpg" width="260" alt="Side Power Switch and USB-C"> |
+| <img src="assets/powered%20by%20two%2018650%20batteries.jpg" width="260" alt="Battery upgrade"> | <img src="assets/finished%20car%20side.jpg" width="260" alt="Side view"> | <img src="assets/finished%20car.jpg" width="260" alt="Top view"> |
 
 #### 💬 Author's Engineering Note
 
-> *To be honest, it was really hard work. I had to solder many times because the thin wires kept falling off and breaking, so I ended up re-soldering them over and over again. Another challenge was gluing everything into place: I had to reposition and carefully align the components inside the enclosure several times.*
->
-> Building this calculator from loose components on a breadboard into a self-contained, battery-powered handheld tool taught me far more than textbook theory ever could. Soldering the `18650` power rail, fitting the display into a custom-cut enclosure, and expanding the firmware from a basic keypad to a 4-mode graphing and base-conversion suite gave me real confidence in hardware-software integration—and even sparked excitement among my classmates and teachers when I demonstrated the prototype at school.
+> *This build showed that prototyping involves iterative troubleshooting, from battery voltage drops to mechanical adjustments, culminating in a reliable `BLE`-controlled robotic platform.*
 
-### Device 03: Probability & Statistics Logger — Code Evolution Log
-
-* **Hardware Stack:** Arduino Nano, KY-017 Tilt/Shake Sensor (`D2`), Tactile Pushbutton (`D3` with `INPUT_PULLUP`), 0.96" OLED Display (`SSD1306` via I2C).
-* **Goal:** Build the firmware completely from scratch—moving from basic static loops to an interactive, hardware-driven C++ state machine.
 
 ---
 
