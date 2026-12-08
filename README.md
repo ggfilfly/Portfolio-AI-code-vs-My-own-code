@@ -178,7 +178,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Key takeaways:**
   * Learned how to orient mirror-imaged motor leads across left and right sides so paired wheels spin in the same forward direction when wired into the `L298N` screw terminals.
 
-![Stage 1 — Motors Soldered and Mounted on Lower Deck](assets/soldering motors for car.jpg)
+![Stage 1 — Motors Soldered and Mounted on Lower Deck](assets/soldering_motors_for_car.jpg)
 
 ---
 
