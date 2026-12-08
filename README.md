@@ -188,7 +188,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Technical bottleneck:**
   * Discovered that `6V` from alkaline AA cells suffered severe voltage sag under four-motor stall current (especially after the `~2V` drop across the `L298N`), causing the Arduino to brown out and wheels to stutter.
 
-![Stage 2 — Initial L298N and AA Battery Setup](assets/1v_of_deck.jpg)
+![Stage 2 — Initial L298N and AA Battery Setup](assets/1v%20of%20deck.jpg)
 
 ---
 
@@ -198,7 +198,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Hardware setbacks:**
   * Ran into noisy SPI wiring/power instability on the `NRF24L01+` modules and discovered that one of the original `TT` gearboxes had a seized internal gear, preventing smooth four-wheel drive.
 
-![Stage 3 — NRF24L01 Radio Control Testing](assets/attempt_to_connect_radio_control.jpg)
+![Stage 3 — NRF24L01 Radio Control Testing](assets/attempt%20to%20connect%20radio%20control.jpg)
 
 ---
 
@@ -207,7 +207,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
   * Replaced the jammed motor-gearbox with a brand-new `TT` unit, swapped the unstable radio link for a clean **BLE Serial module** (`SoftwareSerial` on `D10`/`D11`) controlled via the **Dabble** smartphone gamepad, and wired two `18650` Li-Ion cells in series (`8.4V` full charge) to deliver full torque without voltage drops.
 * **Source Code:** [View `01-ai-baseline.ino` (Dabble BLE Gamepad & L298N Drive)](04-4WD-Bluetooth-Rover/01-ai-baseline.ino)
 
-![Stage 4 — Upgrading to Dual 18650 Series Pack and New Gearbox](assets/powered_by_18650_batteries.jpg)
+![Stage 4 — Upgrading to Dual 18650 Series Pack and New Gearbox](assets/powered%20by%20two%2018650%20batteries.jpg)
 
 ---
 
@@ -215,5 +215,5 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **What I built:**
   * Secured the `2× 18650` battery holders and mini breadboard onto the lower chassis, mounted the upper acrylic deck on brass `M3` standoffs, and verified responsive hold-to-drive controls (`Forward`, `Backward`, `Tank Left`, `Tank Right`, `Auto-Stop`).
 
-![Stage 5 — Final Assembled Rover Side View](assets/finished_car_side.jpg)
-![Stage 5 — Final Assembled Rover Top View](assets/finished_car.jpg)
+![Stage 5 — Final Assembled Rover Side View](assets/finished%20car%20side.jpg)
+![Stage 5 — Final Assembled Rover Top View](assets/finished%20car.jpg)
