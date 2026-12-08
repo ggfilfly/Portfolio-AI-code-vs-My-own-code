@@ -106,16 +106,6 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 | :---: | :---: | :---: | :---: |
 | <img src="assets/soldering%20in%20process.jpg" height="220" alt="Soldering Setup"> | <img src="assets/soldering%20mistake.jpg" height="220" alt="Scorched RX LED"> | <img src="assets/soldering finish.jpg" height="220" alt="Final Soldered Pins"> | <img src="assets/test arduino nano.jpg" height="220" alt="Power Test"> |
 
-### 🏎️ Device 04: 4WD Bluetooth Rover (`v0.1` Build & Evolution)
-
-> **Milestone:** Built a dual-deck 4WD robotic platform from scratch (`Arduino Nano` + `L298N` + `BLE Serial` + `2× 18650` battery pack), overcoming power sag, radio instability, and gearbox issues.
->
-
-| 1. Soldering Motors | 2. Lower Deck & Wheels | 3. `4× AA` Prototype | 4. Radio Test |
-| :---: | :---: | :---: | :---: |
-| <img src="assets/soldering%20motors%20for%20car.jpg" width="210" alt="Soldering leads"> | <img src="assets/1v%20of%20deck.jpg" width="210" alt="Lower acrylic deck"> | <img src="assets/powered%20by%204%20batteries.jpg" width="210" alt="4x AA holder"> | <img src="assets/attempt%20to%20connect%20radio%20control.jpg" width="210" alt="Radio testing"> |
-
-
 ### 📱 Device 01: Autonomous ESP32 Graphing Calculator (`v2.2` Build Progress)
 > **Milestone:** Transitioned from USB-tethered testing to a fully autonomous `18650`-powered instrument with a physical SPDT power switch and live Desmos-style graphing (`CALC` / `GRAPH` / `SOLVER`).
 >
@@ -182,48 +172,25 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 ---
 
-#### Stage 1 (Dec 3, 2026) — Soldering TT Gear Motors & Chassis Mounting
-* **What I built:**
-  * Soldered power leads to all four `TT` gear motors, mounted them onto the lower acrylic deck using T-brackets and screws, and fitted the four wheels onto the drive shafts.
-* **Key takeaways:**
-  * Learned how to orient mirror-imaged motor leads across left and right sides so paired wheels spin in the same forward direction when wired into the `L298N` screw terminals.
+### 🏎️ Device 04: 4WD Bluetooth Rover (`v0.1` Build & Evolution)
 
-![Stage 1 — Motors Soldered and Mounted on Lower Deck](assets/soldering%20motors%20for%20car.jpg)
+> **Milestone:** Built a dual-deck 4WD robotic platform from scratch (`Arduino Nano` + `L298N` + `BLE Serial` + `2× 18650` battery pack), overcoming power sag, radio instability, and gearbox issues.
+>
 
----
+| 1. Soldering Motors | 2. Lower Deck & Wheels | 3. `4× AA` Prototype | 4. Radio Test |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/soldering%20motors%20for%20car.jpg" width="210" alt="Soldering leads"> | <img src="assets/1v%20of%20deck.jpg" width="210" alt="Lower acrylic deck"> | <img src="assets/powered%20by%204%20batteries.jpg" width="210" alt="4x AA holder"> | <img src="assets/attempt%20to%20connect%20radio%20control.jpg" width="210" alt="Radio testing"> |
 
-#### Stage 2 (Dec 3–4, 2026) — Initial L298N Wiring & AA Battery Pack Prototype
-* **What I built:**
-  * Wired the four motors into the `L298N` H-bridge (`OUT1–OUT4`), connected control pins (`D4–D7`, `ENA`/`ENB`) to the `Arduino Nano` on a mini breadboard, and ran initial drive tests using a `4× AA` (`6V`) battery holder.
-* **Technical bottleneck:**
-  * Discovered that `6V` from alkaline AA cells suffered severe voltage sag under four-motor stall current (especially after the `~2V` drop across the `L298N`), causing the Arduino to brown out and wheels to stutter.
+> ### 🏎️ Device 04: Final Dual-Deck Integration & BLE Upgrade (`v0.1` Release)
 
-![Stage 2 — Initial L298N and AA Battery Setup](assets/1v%20of%20deck.jpg)
+> **Milestone:** Integrated a fresh `TT` motor unit, a `2× 18650` series power pack (`7.4–8.4V`), and a `BLE` serial module running **Dabble** firmware on brass standoffs.
+>
 
----
+| 1. `2× 18650` Power Upgrade | 2. Finished Build (Side) | 3. Finished Build (Top) |
+| :---: | :---: | :---: |
+| <img src="assets/powered%20by%20two%2018650%20batteries.jpg" width="260" alt="Battery upgrade"> | <img src="assets/finished%20car%20side.jpg" width="260" alt="Side view"> | <img src="assets/finished%20car.jpg" width="260" alt="Top view"> |
 
-#### Stage 3 (Dec 4–5, 2026) — NRF24L01+ Radio Control Attempt & Gearbox Failure
-* **What I built:**
-  * Built a dedicated wireless handheld transmitter using an `Arduino Uno`, `KY-023` analog joystick, and `NRF24L01+` 2.4GHz transceiver modules to control the rover over radio.
-* **Hardware setbacks:**
-  * Ran into noisy SPI wiring/power instability on the `NRF24L01+` modules and discovered that one of the original `TT` gearboxes had a seized internal gear, preventing smooth four-wheel drive.
+#### 💬 Author's Engineering Note
 
-![Stage 3 — NRF24L01 Radio Control Testing](assets/attempt%20to%20connect%20radio%20control.jpg)
+> *This build showed that prototyping involves iterative troubleshooting, from battery voltage drops to mechanical adjustments, culminating in a reliable `BLE`-controlled robotic platform.*
 
----
-
-#### Stage 4 (Dec 8, 2026) — Hardware Upgrade: Replacement Gearbox, BLE Module & 2× 18650 Power
-* **What I built:**
-  * Replaced the jammed motor-gearbox with a brand-new `TT` unit, swapped the unstable radio link for a clean **BLE Serial module** (`SoftwareSerial` on `D10`/`D11`) controlled via the **Dabble** smartphone gamepad, and wired two `18650` Li-Ion cells in series (`8.4V` full charge) to deliver full torque without voltage drops.
-* **Source Code:** [View `01-ai-baseline.ino` (Dabble BLE Gamepad & L298N Drive)](04-4WD-Bluetooth-Rover/01-ai-baseline.ino)
-
-![Stage 4 — Upgrading to Dual 18650 Series Pack and New Gearbox](assets/powered%20by%20two%2018650%20batteries.jpg)
-
----
-
-#### Stage 5 (Dec 8, 2026) — Final Dual-Deck Assembly & Testing
-* **What I built:**
-  * Secured the `2× 18650` battery holders and mini breadboard onto the lower chassis, mounted the upper acrylic deck on brass `M3` standoffs, and verified responsive hold-to-drive controls (`Forward`, `Backward`, `Tank Left`, `Tank Right`, `Auto-Stop`).
-
-![Stage 5 — Final Assembled Rover Side View](assets/finished%20car%20side.jpg)
-![Stage 5 — Final Assembled Rover Top View](assets/finished%20car.jpg)
