@@ -188,7 +188,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Technical bottleneck:**
   * Discovered that `6V` from alkaline AA cells suffered severe voltage sag under four-motor stall current (especially after the `~2V` drop across the `L298N`), causing the Arduino to brown out and wheels to stutter.
 
-![Stage 2 — Initial L298N and AA Battery Setup](assets/powered_by_4_batteries.jpg)
+![Stage 2 — Initial L298N and AA Battery Setup](assets/1v_of_deck.jpg)
 
 ---
 
