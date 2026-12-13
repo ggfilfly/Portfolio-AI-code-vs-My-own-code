@@ -108,7 +108,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 ---
 
-### 🔧 Hardware Assembly Log: Preparing Display & I2S Microphone (Project #5 Pre-Build)
+## 🔧 Hardware Assembly Log: Preparing Display & I2S Microphone (Project #5 Pre-Build)
 
 * **Objective:** Solder header pins onto the `ST7789` TFT display (`240×320`) and the `INMP441` omnidirectional I2S microphone ahead of the upcoming `ESP32-S3` Voice AI Robot assembly.
 * **Technique:** Positioned header pins on the rear side of the display PCB to keep the front glass flush, and soldered all 6 contacts on the `INMP441` rapidly (`< 2s` per pin) without alcohol washing to protect the delicate internal acoustic membrane.
@@ -159,7 +159,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 | 1. Coin Flip & Distribution Mode (`M1`) | 2. Enclosure & Tactile Control Side | 3. Both Finished Instruments (`#02` & `#03`) |
 | :---: | :---: | :---: |
-| <img src="assets/3_dev_1mode.jpg" width="240"> | <img src="assets/3_dev_button_side.jpg" width="240"> | <img src="assets/2_3_dev_together.jpg" width="240"> |
+| <img src="assets/3_dev_1mode.png" width="240"> | <img src="assets/3_dev_button_side.png" width="240"> | <img src="assets/2_3_dev_together.png" width="240"> |
 
 ### Device 03: Probability & Statistics Logger — Code Evolution Log
 
