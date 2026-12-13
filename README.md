@@ -115,7 +115,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 * **Verification & Lesson Learned:** Verified the `ST7789` module via hardware SPI on an `Arduino Uno` powered strictly from the `3.3V` rail (using a breadboard bus to split `3.3V` to both `VDD` and `BL`) with the `Adafruit_ST7789` library (`ST7789 OK!`). The `INMP441` requires a native I2S bus and will be tested once the `ESP32-S3` arrives.
 
 | Soldered Pins | ST7789 SPI Test (`3.3V` on Uno) |
-| :---: | :---: | :---: |
+| :---: | :---: |
 | <img src="assets/soldering%20st7789%20and%20inmp441.jpg" width="240"> | <img src="assets/test%20st7789.jpg" width="240"> |
 
 
