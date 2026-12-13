@@ -149,7 +149,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 | 1. Live Distance & Area UI (`STEP 1/3`) | 2. Dual-Transducer `HC-SR04` Front | 3. Flush `TTP223` Sensor & Power Side |
 | :---: | :---: | :---: |
-| <img src="assets/2-dev-screen.jpg" width="240"> | <img src="assets/2-dev-ultrasound-sensor.jpg" width="240"> | <img src="assets/2-dev-side.jpg" width="240"> |
+| <img src="assets/2-dev-screen.png" width="240"> | <img src="assets/2-dev-ultrasound-sensor.png" width="240"> | <img src="assets/2-dev-side.png" width="240"> |
 
 ---
 
