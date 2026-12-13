@@ -176,6 +176,11 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 > *Building this handheld probability logger required fitting an Arduino Nano, 18650 battery bay, charging module, and tactile mode controls into a tight custom-cut housing without pinching wires. Seeing the real-time OLED histograms shift toward a normal bell curve during two-dice simulations makes abstract statistics tangible, and my next goal is rewriting the simulation logic (02-my-final-code.ino) line by line on my own.*
 >
 
+### Device 04: 4WD Bluetooth Rover — Engineering & Build Log
+
+* **Hardware Stack:** Arduino Nano, L298N Dual H-Bridge Motor Driver, 4× TT DC Gear Motors, BLE Serial Module (`D10`/`D11`), Dual `18650` Li-Ion Series Pack (`7.4–8.4V`), 4WD Acrylic Dual-Deck Chassis.
+* **Core Goal:** Build a reliable, untethered 4WD robotic platform from scratch—troubleshooting power drops, mechanical gearbox failure, and wireless communication protocols along the way.
+
 ### 🏎️ Device 04: 4WD Bluetooth Rover (`v0.1` Build & Evolution)
 
 > **Milestone:** Built a dual-deck 4WD robotic platform from scratch (`Arduino Nano` + `L298N` + `BLE Serial` + `2× 18650` battery pack), overcoming power sag, radio instability, and gearbox issues.
@@ -233,13 +238,3 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 #### Next Milestone (Planned)
 * **Day 3 — OLED Graphics (`U8g2`) & Enclosure:** Port Serial Monitor probability outputs to live bar histograms on the `0.96" OLED` display and mount the electronics into the custom enclosure.
-
-### Device 04: 4WD Bluetooth Rover — Engineering & Build Log
-
-* **Hardware Stack:** Arduino Nano, L298N Dual H-Bridge Motor Driver, 4× TT DC Gear Motors, BLE Serial Module (`D10`/`D11`), Dual `18650` Li-Ion Series Pack (`7.4–8.4V`), 4WD Acrylic Dual-Deck Chassis.
-* **Core Goal:** Build a reliable, untethered 4WD robotic platform from scratch—troubleshooting power drops, mechanical gearbox failure, and wireless communication protocols along the way.
-
----
-
-
-
