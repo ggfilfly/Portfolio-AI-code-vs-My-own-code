@@ -143,6 +143,8 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 ---
 
+---
+
 ### 📏 Device 02: Ultrasonic Room Scanner (`v1.0` Finished Enclosure Build)
 
 > **Milestone:** Completed full enclosure integration for the autonomous `18650`-powered ultrasonic geometry scanner (`HC-SR04` + `0.96" OLED` + `Arduino Nano`), replacing the initial touch sensor with a flush-mounted `TTP223` capacitive button for instant multi-step length, area, and volume calculations.
@@ -157,9 +159,14 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 > **Milestone:** Finalized the handheld `Arduino Nano` probability simulator in a custom-cut enclosure with `18650` battery autonomy, tactile mode-switching controls, and live OLED histograms demonstrating coin flips (`M1`), single-die distribution (`M2`), and the bell curve of two-dice sums (`M3`).
 
-| 1. Coin Flip & Distribution Mode (`M1`) | 2. Enclosure & Tactile Control Side | 3. Both Finished Instruments (`#02` & `#03`) |
+| 1. Mode 1: Coin Flip Distribution (`M1`) | 2. Mode 2: Single-Die Histogram (`M2`) | 3. Mode 3: Two-Dice Bell Curve (`M3`) |
 | :---: | :---: | :---: |
-| <img src="assets/3_dev_1mode.png" width="240"> | <img src="assets/3_dev_button_side.png" width="240"> | <img src="assets/2_3_dev_together.png" width="240"> |
+| <img src="assets/3_dev_1mode.png" width="240"> | <img src="assets/3_dev_2mode.png" width="240"> | <img src="assets/3dev_3mode.png" width="240"> |
+
+| 4. Tactile Control Button Side | 5. Enclosure Profile & Charging Bay | 6. Both Finished Instruments (`#02` & `#03`) |
+| :---: | :---: | :---: |
+| <img src="assets/3_dev_button_side.png" width="240"> | <img src="assets/3_dev_side.png" width="240"> | <img src="assets/2_3_dev_together.png" width="240"> |
+
 
 ### Device 03: Probability & Statistics Logger — Code Evolution Log
 
