@@ -173,7 +173,7 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 #### 💬 Author's Engineering Note
 
-> *Building this handheld probability logger required fitting an Arduino Nano, 18650 battery bay, charging module, and tactile mode controls into a tight custom-cut housing without pinching wires. Seeing the real-time OLED histograms shift toward a normal bell curve during two-dice simulations makes abstract statistics tangible, and my next goal is rewriting the simulation logic (02-my-final-code.ino) line by line on my own.
+> *Building this handheld probability logger required fitting an Arduino Nano, 18650 battery bay, charging module, and tactile mode controls into a tight custom-cut housing without pinching wires. Seeing the real-time OLED histograms shift toward a normal bell curve during two-dice simulations makes abstract statistics tangible, and my next goal is rewriting the simulation logic (02-my-final-code.ino) line by line on my own.*
 >
 
 ### 🏎️ Device 04: 4WD Bluetooth Rover (`v0.1` Build & Evolution)
