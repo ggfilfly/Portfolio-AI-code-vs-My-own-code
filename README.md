@@ -176,6 +176,27 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 > *Building this handheld probability logger required fitting an Arduino Nano, 18650 battery bay, charging module, and tactile mode controls into a tight custom-cut housing without pinching wires. Seeing the real-time OLED histograms shift toward a normal bell curve during two-dice simulations makes abstract statistics tangible, and my next goal is rewriting the simulation logic (02-my-final-code.ino) line by line on my own.
 >
 
+### 🏎️ Device 04: 4WD Bluetooth Rover (`v0.1` Build & Evolution)
+
+> **Milestone:** Built a dual-deck 4WD robotic platform from scratch (`Arduino Nano` + `L298N` + `BLE Serial` + `2× 18650` battery pack), overcoming power sag, radio instability, and gearbox issues.
+>
+
+| 1. Soldering Motors | 2. Lower Deck & Wheels | 3. `4× AA` Prototype | 4. Radio Test |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/soldering%20motors%20for%20car.jpg" width="210" alt="Soldering leads"> | <img src="assets/1v%20of%20deck.jpg" width="210" alt="Lower acrylic deck"> | <img src="assets/powered%20by%204%20batteries.jpg" width="210" alt="4x AA holder"> | <img src="assets/attempt%20to%20connect%20radio%20control.jpg" width="210" alt="Radio testing"> |
+
+> ### 🏎️ Device 04: Final Dual-Deck Integration & BLE Upgrade (`v0.1` Release)
+
+> **Milestone:** Integrated a fresh `TT` motor unit, a `2× 18650` series power pack (`7.4–8.4V`), and a `BLE` serial module running **Dabble** firmware on brass standoffs.
+>
+
+| 1. `2× 18650` Power Upgrade | 2. Finished Build (Side) | 3. Finished Build (Top) |
+| :---: | :---: | :---: |
+| <img src="assets/powered%20by%20two%2018650%20batteries.jpg" width="260" alt="Battery upgrade"> | <img src="assets/finished%20car%20side.jpg" width="260" alt="Side view"> | <img src="assets/finished%20car.jpg" width="260" alt="Top view"> |
+
+#### 💬 Author's Engineering Note
+
+> *This build showed that prototyping involves iterative troubleshooting, from battery voltage drops to mechanical adjustments, culminating in a reliable `BLE`-controlled robotic platform.*
 ### Device 03: Probability & Statistics Logger — Code Evolution Log
 
 * **Hardware Stack:** Arduino Nano, KY-017 Tilt/Shake Sensor (`D2`), Tactile Pushbutton (`D3` with `INPUT_PULLUP`), 0.96" OLED Display (`SSD1306` via I2C).
@@ -220,25 +241,5 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 ---
 
-### 🏎️ Device 04: 4WD Bluetooth Rover (`v0.1` Build & Evolution)
 
-> **Milestone:** Built a dual-deck 4WD robotic platform from scratch (`Arduino Nano` + `L298N` + `BLE Serial` + `2× 18650` battery pack), overcoming power sag, radio instability, and gearbox issues.
->
-
-| 1. Soldering Motors | 2. Lower Deck & Wheels | 3. `4× AA` Prototype | 4. Radio Test |
-| :---: | :---: | :---: | :---: |
-| <img src="assets/soldering%20motors%20for%20car.jpg" width="210" alt="Soldering leads"> | <img src="assets/1v%20of%20deck.jpg" width="210" alt="Lower acrylic deck"> | <img src="assets/powered%20by%204%20batteries.jpg" width="210" alt="4x AA holder"> | <img src="assets/attempt%20to%20connect%20radio%20control.jpg" width="210" alt="Radio testing"> |
-
-> ### 🏎️ Device 04: Final Dual-Deck Integration & BLE Upgrade (`v0.1` Release)
-
-> **Milestone:** Integrated a fresh `TT` motor unit, a `2× 18650` series power pack (`7.4–8.4V`), and a `BLE` serial module running **Dabble** firmware on brass standoffs.
->
-
-| 1. `2× 18650` Power Upgrade | 2. Finished Build (Side) | 3. Finished Build (Top) |
-| :---: | :---: | :---: |
-| <img src="assets/powered%20by%20two%2018650%20batteries.jpg" width="260" alt="Battery upgrade"> | <img src="assets/finished%20car%20side.jpg" width="260" alt="Side view"> | <img src="assets/finished%20car.jpg" width="260" alt="Top view"> |
-
-#### 💬 Author's Engineering Note
-
-> *This build showed that prototyping involves iterative troubleshooting, from battery voltage drops to mechanical adjustments, culminating in a reliable `BLE`-controlled robotic platform.*
 
