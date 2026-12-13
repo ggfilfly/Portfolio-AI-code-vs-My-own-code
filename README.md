@@ -153,6 +153,10 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 | :---: | :---: | :---: |
 | <img src="assets/2-dev-screen.png" width="240"> | <img src="assets/2-dev-ultrasound-sensor.png" width="240"> | <img src="assets/2-dev-side.png" width="240"> |
 
+#### 💬 Author's Engineering Note
+
+> *Integrating the ultrasonic sensor, 0.96" OLED screen, and 18650 power rail into a compact enclosure taught me how critical internal wire routing and component clearance are before sealing a build. When the original touch sensor proved inconsistent on battery power, swapping it for a flush-mounted TTP223 capacitive sensor eliminated input lag immediately. With the hardware now complete and reliable for live classroom geometry demos, my next step is writing my own custom C++ firmware (02-my-final-code.ino) from scratch.*
+>
 ---
 
 ### 🎲 Device 03: Probability & Statistics Logger (`v1.0` Finished Enclosure Build)
@@ -167,6 +171,10 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 | :---: | :---: | :---: |
 | <img src="assets/3_dev_button_side.png" width="240"> | <img src="assets/3_dev_side.png" width="240"> | <img src="assets/2_3_dev_together.png" width="240"> |
 
+#### 💬 Author's Engineering Note
+
+> *Building this handheld probability logger required fitting an Arduino Nano, 18650 battery bay, charging module, and tactile mode controls into a tight custom-cut housing without pinching wires. Seeing the real-time OLED histograms shift toward a normal bell curve during two-dice simulations makes abstract statistics tangible, and my next goal is rewriting the simulation logic (02-my-final-code.ino) line by line on my own.
+>
 
 ### Device 03: Probability & Statistics Logger — Code Evolution Log
 
