@@ -161,9 +161,9 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 
 ### 🎲 Device 03: Probability & Statistics Logger (`v1.0` Finished Enclosure Build)
 
-> **Milestone:** Finalized the handheld `Arduino Nano` probability simulator in a custom-cut enclosure with `18650` battery autonomy, tactile mode-switching controls, and live OLED histograms demonstrating coin flips (`M1`), single-die distribution (`M2`), and the bell curve of two-dice sums (`M3`).
+> **Milestone:** Finalized the handheld `Arduino Nano` probability simulator in a custom-cut enclosure with `18650` battery autonomy, tactile mode-switching controls, and live OLED histograms demonstrating coin flips (`M1`), normal distribution (`M2`), and tossing 500 coins (`M3`).
 
-| 1. Mode 1: Coin Flip Distribution (`M1`) | 2. Mode 2: Single-Die Histogram (`M2`) | 3. Mode 3: Two-Dice Bell Curve (`M3`) |
+| 1. Mode 1: Coin Flip Distribution (`M1`) | 2. Mode 2: Gauss curve (`M2`) | 3. Mode 3: Tossing 500 coins (`M3`) |
 | :---: | :---: | :---: |
 | <img src="assets/3_dev_1mode.png" width="240"> | <img src="assets/3_dev_2mode.png" width="240"> | <img src="assets/3dev_3mode.png" width="240"> |
 
