@@ -141,6 +141,26 @@ https://github.com/user-attachments/assets/7d13b7d3-eeee-4b9d-bb40-0559bf3f3e02
 >
 > Building this calculator from loose components on a breadboard into a self-contained, battery-powered handheld tool taught me far more than textbook theory ever could. Soldering the `18650` power rail, fitting the display into a custom-cut enclosure, and expanding the firmware from a basic keypad to a 4-mode graphing and base-conversion suite gave me real confidence in hardware-software integration—and even sparked excitement among my classmates and teachers when I demonstrated the prototype at school.
 
+---
+
+### 📏 Device 02: Ultrasonic Room Scanner (`v1.0` Finished Enclosure Build)
+
+> **Milestone:** Completed full enclosure integration for the autonomous `18650`-powered ultrasonic geometry scanner (`HC-SR04` + `0.96" OLED` + `Arduino Nano`), replacing the initial touch sensor with a flush-mounted `TTP223` capacitive button for instant multi-step length, area, and volume calculations.
+
+| 1. Live Distance & Area UI (`STEP 1/3`) | 2. Dual-Transducer `HC-SR04` Front | 3. Flush `TTP223` Sensor & Power Side |
+| :---: | :---: | :---: |
+| <img src="assets/2-dev-screen.jpg" width="240"> | <img src="assets/2-dev-ultrasound-sensor.jpg" width="240"> | <img src="assets/2-dev-side.jpg" width="240"> |
+
+---
+
+### 🎲 Device 03: Probability & Statistics Logger (`v1.0` Finished Enclosure Build)
+
+> **Milestone:** Finalized the handheld `Arduino Nano` probability simulator in a custom-cut enclosure with `18650` battery autonomy, tactile mode-switching controls, and live OLED histograms demonstrating coin flips (`M1`), single-die distribution (`M2`), and the bell curve of two-dice sums (`M3`).
+
+| 1. Coin Flip & Distribution Mode (`M1`) | 2. Enclosure & Tactile Control Side | 3. Both Finished Instruments (`#02` & `#03`) |
+| :---: | :---: | :---: |
+| <img src="assets/3_dev_1mode.jpg" width="240"> | <img src="assets/3_dev_button_side.jpg" width="240"> | <img src="assets/2_3_dev_together.jpg" width="240"> |
+
 ### Device 03: Probability & Statistics Logger — Code Evolution Log
 
 * **Hardware Stack:** Arduino Nano, KY-017 Tilt/Shake Sensor (`D2`), Tactile Pushbutton (`D3` with `INPUT_PULLUP`), 0.96" OLED Display (`SSD1306` via I2C).
